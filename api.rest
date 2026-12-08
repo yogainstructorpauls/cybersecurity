@@ -1,12 +1,30 @@
 GET http://127.0.0.1:3000/v1/client/test HTTP/1.1
-content-type: application/json
-Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImhlZGljc3ozYzR5ZHozMDNrMm50IiwiaWF0IjoxNzk1NDMwNTc4fQ.STIwCsqZHqCwPTNUMvxoA6qArFTtpg1npf3JfImn1RE; Path=/; HttpOnly
+Content-Type: application/json
+Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NTc4OTY2LCJpYXQiOjE3OTY3MTU5NDh9.Hia-_Is_ge8CtdLVwhLjwz7IFA-J-uUbodFxc6A408M
 
 ###
 
 POST http://127.0.0.1:3000/v1/client/register HTTP/1.1
-content-type: application/json
+Content-Type: application/json
 
 {
-    "username": "christ8"
+    "username": "pruss"
 }
+
+###
+
+POST http://127.0.0.1:3000/v1/games HTTP/1.1
+Content-Type: application/json
+Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NTc4OTY2LCJpYXQiOjE3OTY3MTU5NDh9.Hia-_Is_ge8CtdLVwhLjwz7IFA-J-uUbodFxc6A408M
+
+{
+    "slug": "abcs",
+    "title": "asds",
+    "max_score": 100
+}
+
+### 
+
+GET http://127.0.0.1:3000/v1/games HTTP/1.1
+Content-Type: application/json
+Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImhlZGljc3ozYzR5ZHozMDNrMm50IiwiaWF0IjoxNzk1NDMwNTc4fQ.STIwCsqZHqCwPTNUMvxoA6qArFTtpg1npfJ3fImn1RE
